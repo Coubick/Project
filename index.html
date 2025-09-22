@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Главная</title>
+  <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js"></script>
+  <link rel="stylesheet" href="main.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500&display=swap" rel="stylesheet">
+
+</head>
+<body>
+  <header>
+    <nav class="nav-header">
+        <div class="container">
+            <div class="header-inner">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="/index.html" class="nav-link">Главная</a></li>
+                    <li class="nav-item"><a href="" class="nav-link"></a></li>
+                    <li class="nav-item"><a href="" class="nav-link"></a></li>
+                    <li class="nav-item"><a href="" class="nav-link"></li>
+                    <li class="nav-item"><a href="" class="nav-link"></a></li>
+                </ul>     
+            </div>
+        </div>
+    </nav>
+      <section class="hero">
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <h1>История русской науки в истории одного дома</h1>
+      <h3 class="hero-participants-title">Университет ИТМО</h3>
+    </div>
+  </section>
+</header>
+  <section class="first">
+    <div class="container">
+      <div class="first_inner">
+        <p class="title">Дом Академиков - c начала XIX века являлся жилым домом Императорской Санкт-Петербургской
+            Академии наук, затем — Академии наук СССР, в нём проживали многие выдающиеся деятели российской и советской науки.</p>
+        <img src="photo.jpg" class="photo">
+      </div>
+    </div>
+  </section>
+  <div class="container">
+    <div class="video">
+      <iframe width="700" height="455" src="https://www.youtube.com/embed/X3aKSHOhujk?si=7EoxlJfqbt3LuVOO" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+  </div>
+  <div class="container">
+    <model-viewer src="HouseModel.glb" ar ar-modes="webxr scene-viewer quick-look" camera-controls tone-mapping="neutral" poster="poster.webp" shadow-intensity="1" camera-orbit="30.71deg 78.02deg 30.94m" field-of-view="30deg">
+      <div class="progress-bar hide" slot="progress-bar">
+          <div class="update-bar"></div>
+      </div>
+      <button slot="ar-button" id="ar-button">
+          View in your space
+      </button>
+      <div id="ar-prompt">
+        <p></p>
+          <img src="https://modelviewer.dev/shared-assets/icons/hand.png">
+      </div>
+  </model-viewer>
+  
+  </div>
+  <div class="persons">
+    <p class="persons_title">Жильцы "Дома академиков"</p>
+    <div class="container"> 
+      <div class="persons_inner">
+        <ul class="person-list">
+          <li>
+              <a href="carp.html" class="person-link">
+                  <div class="person-content">
+                      <img src="carp.png" alt="Александр Карпинский" class="person-image">
+                      <div class="person-text">
+                          <h2>Александр Петрович Карпинский  (1847–1936)</h2>
+                          <p>
+                              - Выдающийся российский геолог, первый президент Академии наук СССР. Родился 7 января 1847 года в Турьинских Рудниках (Свердловская область) в семье горных инженеров. Окончил Горный институт с золотой медалью и посвятил жизнь геологическим исследованиям.
+                              С 1899 по 1935 год Карпинский жил в Доме академиков в Санкт-Петербурге. В его квартире часто собирались коллеги, обсуждая научные проблемы. В 1921 году он вмешался в судьбу В. И. Вернадского, помогая добиться его освобождения.
+                              Был награждён медалью У. Волластона – высшей наградой Лондонского геологического общества. Участвовал в создании геологической карты Европы. В его честь названы геологические объекты и минерал карпинскит.
+                          </p>
+                      </div>
+                  </div>
+              </a>
+          </li>
+          <li>
+            <a href="lap.html" class="person-link">
+                <div class="person-content">
+                    <img src="lap.png" alt="Иван Кулибин" class="person-image">
+                    <div class="person-text">
+                        <h2>Александр Михайлович Ляпунов</h2>
+                        <p>
+                          Александр Михайлович Ляпунов (1857–1918) — выдающийся русский математик и механик, один из основоположников теории устойчивости динамических систем. Родился в Ярославле в семье астронома, рано потерял отца и воспитывался в семье родственника Рафаила Сеченова. Окончил физико-математический факультет Санкт-Петербургского университета, где учился у П. Л. Чебышёва. С 1885 года преподавал в Харьковском университете, а в 1902 году переехал в Петербург, став академиком. Трагические события последних лет жизни Ляпунова связаны с болезнью и смертью его жены Натальи. После её кончины в 1918 году он покончил с собой.
+                          Жизнь в Доме академиков
+                          В 1902 году Ляпунов переехал в Петербург, поселившись в Доме академиков. Здесь он сосредоточился на исследованиях вращающихся жидкостей, опубликовав ряд важных работ.
+                       </p>
+                    </div>
+                </div>
+            </a>
+        </li>
+          <li>
+              <a href="culib.html" class="person-link">
+                  <div class="person-content">
+                      <img src="culibin.png" alt="Иван Кулибин" class="person-image">
+                      <div class="person-text">
+                          <h2>Иван Петрович Кулибин</h2>
+                          <p>
+                              Иван Петрович Кулибин (1735–1818) — выдающийся русский механик-изобретатель, чьи работы оказали значительное влияние на развитие техники в России. 
+                              Родился 21 апреля 1735 года в Нижнем Новгороде в консервативной семье старообрядцев. С детства проявлял интерес к наукам.
+                              В раннем возрасте начал собирать и разбирать часы, после личной встречи с Екатериной 2, она ему предложила переехать в столицу и работать там, на что он согласился. 
+                              С 1770 по 1801 работает заведующим механической мастерской (при этом с 1770 по 1781 проживает в доме академиков по адресу 7-я линия Васильевского острова, д. 2/11). В это время совершает создает свои величайшие изобретения (одноарочный мост, прожектор, модель водоходного судна, винтовой лифт в Эрмитаже, оптический телеграф и другие).
+                          </p>
+                      </div>
+                  </div>
+              </a>
+          </li>
+          <li>
+              <a href="steklo.html" class="person-link">
+                  <div class="person-content">
+                      <img src="steklo.png" alt="Иван Кулибин" class="person-image">
+                      <div class="person-text">
+                          <h2>Владимир Андреевич Стеклов</h2>
+                          <p>
+                            Владимир Андреевич Стеклов родился в Нижнем Новгороде 9 января 1864 года (28 декабря 1863 по
+                            старому стилю). Его отец Андрей Иванович окончил духовную академию, но занимался в
+                            основном преподаванием истории. Его мать, Екатерина Александровна была родной
+                            сестрой известного публициста - Н.А. Добролюбова. Она занималась воспитанием детей
+                            - у Стеклова было три младшие сестры.
+                            Уже в школе Стеклов склонялся к изучению физики и математики, поэтому после
+                            окончания гимназии с отличием, поступил в Московский университет. После первого
+                            курса он перевелся на математический факультет в Харьковском университете, где он в
+                            дальнейшем защити и магистерскую, и докторскую диссертации.
+                         </p>
+                      </div>
+                  </div>
+              </a>
+          </li>
+      </ul>
+      </div>
+      <div class="konec"><img src="konez.png" width="400" alt=""></div>
+      <p class="link"><a href="https://docs.google.com/forms/d/e/1FAIpQLSfF7_6E0rOSodBV989jH_QOsDhZPVL8RceKp_93rDk1DeoPPA/viewform?usp=header" class="link">Обратная связь</a></p>
+    </div>
+  </div>
+</body>
+</html>
